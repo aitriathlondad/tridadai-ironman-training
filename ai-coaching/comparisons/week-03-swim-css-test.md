@@ -9,12 +9,12 @@ What is my swim CSS, and what paces does it set for the build?
 ## What each plan said
 
 - **Muse:** CSS test in Week 3 — 400 yd time trial, recover, 200 yd time trial. CSS = the pace that fits both efforts.
-- **ChatGPT:** _Plan not yet generated._
-- **Claude:** _Plan not yet generated._
+- **ChatGPT:** No CSS test scheduled on its poster; lists current swim CSS ~1:42 / 100 yd as a benchmark.
+- **Claude:** No CSS test scheduled on its poster; prints no CSS number.
 
 ## Where they disagreed
 
-_To be filled once all three plans exist._
+Muse scheduled the test in Week 3 and ran it. Neither comparison poster schedules a CSS test — they take the CSS as a given input rather than a test to run.
 
 ## What actually happened
 
@@ -24,4 +24,4 @@ _To be filled once all three plans exist._
 
 ## Verdict
 
-_To be filled once all three plans exist._
+Muse's call — test early in Week 3 and set paces from the measurement. Neither comparison poster schedules a CSS test, so there's nothing to judge them against on this one; the 1:42.0 they both take as a given came from the Muse test.

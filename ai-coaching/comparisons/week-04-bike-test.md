@@ -9,12 +9,12 @@ What is my working FTP, and what power targets does it set for the build?
 ## What each plan said
 
 - **Muse:** FTP test in Week 4 — KICKR, 60 min: 20 easy, 20 min at hardest sustainable effort (middle 20 as a free ride so ERG doesn't cap it), 20 easy. Working FTP = 0.95 × the 20-minute average power. Provisional FTP until then: 150 W.
-- **ChatGPT:** _Plan not yet generated._
-- **Claude:** _Plan not yet generated._
+- **ChatGPT:** No FTP test scheduled on its poster; no FTP number given.
+- **Claude:** Names "FTP and run tests" in Rebuild (Nov 30–Jan 31) but gives no date, protocol, or FTP number.
 
 ## Where they disagreed
 
-_To be filled once all three plans exist._
+Muse gives a dated protocol (Dec 5, 0.95 × 20-min average). Claude names the test without a date or protocol. ChatGPT doesn't name an FTP test at all.
 
 ## What actually happened
 

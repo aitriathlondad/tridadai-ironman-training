@@ -1,0 +1,15 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W01 Mon - 30 min Easy Z1-Z2</name>
+    <description>IRONMAN Montana plan, Week 1 (Nov 9-15, 2026). Easy KICKR ride, cadence 85-90, no surges. Note average HR and how the saddle feels. Power targets are % of your Zwift FTP.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 1"/>
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.60" Cadence="85"/>
+        <SteadyState Duration="1200" Power="0.60" Cadence="88"/>
+        <Cooldown Duration="300" PowerLow="0.60" PowerHigh="0.45"/>
+    </workout>
+</workout_file>

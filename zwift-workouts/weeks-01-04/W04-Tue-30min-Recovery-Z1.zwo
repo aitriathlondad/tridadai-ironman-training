@@ -1,0 +1,15 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W04 Mon - 30 min Recovery Z1</name>
+    <description>IRONMAN Montana plan, Week 4 (Nov 30-Dec 6, 2026). Deload week: 30 min Z1 only. Deload means deload. Power targets are % of your Zwift FTP.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 4"/>
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.40" PowerHigh="0.50"/>
+        <SteadyState Duration="1200" Power="0.50"/>
+        <Cooldown Duration="300" PowerLow="0.50" PowerHigh="0.40"/>
+    </workout>
+</workout_file>

@@ -1,0 +1,17 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W02 Mon - 35 min Z2 with Surges</name>
+    <description>IRONMAN Montana plan, Week 2 (Nov 16-22, 2026). 35 min Z2 with 4 x 1 min at a slightly firmer gear, still conversational, 2 min easy between. Power targets are % of your Zwift FTP.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 2"/>
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.62"/>
+        <SteadyState Duration="360" Power="0.65"/>
+        <IntervalsT Repeat="4" OnDuration="60" OffDuration="120" OnPower="0.80" OffPower="0.62"/>
+        <SteadyState Duration="420" Power="0.65"/>
+        <Cooldown Duration="300" PowerLow="0.62" PowerHigh="0.45"/>
+    </workout>
+</workout_file>

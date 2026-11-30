@@ -9,12 +9,12 @@ What is my swim CSS, and what paces does it set for the build?
 ## What each plan said
 
 - **Muse:** CSS test in Week 3 — 400 yd time trial, recover, 200 yd time trial. CSS = the pace that fits both efforts.
-- **ChatGPT:** No CSS test scheduled on its poster; lists current swim CSS ~1:42 / 100 yd as a benchmark.
-- **Claude:** No CSS test scheduled on its poster; prints no CSS number.
+- **ChatGPT:** Poster lists current swim CSS ~1:42 / 100 yd as a benchmark, no test scheduled. Week-by-week plan records Week 3 as history: CSS test Nov 24, 1:42/100 yd; Fri run 2.97 mi; Sun 75-min bike with one GU gel.
+- **Claude:** Poster prints no CSS number. Week-by-week plan records Week 0 (Nov 23–29): Nov 24 CSS test 1:42/100 yd; Nov 27 easy run 2.97 mi at 10:35/mi, ankle ~2/10; Sun Nov 29 Zwift Z2 75 min.
 
 ## Where they disagreed
 
-Muse scheduled the test in Week 3 and ran it. Neither comparison poster schedules a CSS test — they take the CSS as a given input rather than a test to run.
+Muse scheduled the test in Week 3 and ran it. Neither comparison plan schedules a CSS test — both were asked Nov 30, after it was done, so they record it as history and take 1:42 as a given input. All three agree on the number.
 
 ## What actually happened
 
@@ -24,4 +24,4 @@ Muse scheduled the test in Week 3 and ran it. Neither comparison poster schedule
 
 ## Verdict
 
-Muse's call — test early in Week 3 and set paces from the measurement. Neither comparison poster schedules a CSS test, so there's nothing to judge them against on this one; the 1:42.0 they both take as a given came from the Muse test.
+Muse's call — test early in Week 3 and set paces from the measurement. Neither comparison plan schedules a CSS test (both arrived after it was done), so there's nothing to judge them against on this one; the 1:42.0 they both record came from the Muse test. Both corroborate the Week 3 details: 2.97-mi run, 75-min Sunday bike.

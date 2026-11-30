@@ -9,12 +9,12 @@ What is my working FTP, and what power targets does it set for the build?
 ## What each plan said
 
 - **Muse:** FTP test in Week 4 — KICKR, 60 min: 20 easy, 20 min at hardest sustainable effort (middle 20 as a free ride so ERG doesn't cap it), 20 easy. Working FTP = 0.95 × the 20-minute average power. Provisional FTP until then: 150 W.
-- **ChatGPT:** No FTP test scheduled on its poster; no FTP number given.
-- **Claude:** Names "FTP and run tests" in Rebuild (Nov 30–Jan 31) but gives no date, protocol, or FTP number.
+- **ChatGPT:** Week-by-week plan: FTP test Sat Dec 5 — 20-min free-ride effort on the KICKR, FTP ≈ 0.95 × 20-min average, only if the Assioma pedals are installed and shaken down; otherwise an easy 60–75 min ride and postpone. Run benchmark Thu Dec 3, aerobic only, explicitly not a threshold test. Matches Muse.
+- **Claude:** Week-by-week plan: FTP **ramp test Tue Dec 1**; run test **Sat Dec 5** (30-min). FTP 150 W placeholder. No protocol detail for either test beyond that.
 
 ## Where they disagreed
 
-Muse gives a dated protocol (Dec 5, 0.95 × 20-min average). Claude names the test without a date or protocol. ChatGPT doesn't name an FTP test at all.
+Muse and ChatGPT agree exactly: run benchmark Dec 3 (aerobic), FTP test Dec 5 (20-min free ride, 0.95 × average). Claude diverges on both: ramp test Dec 1 instead of Dec 5, run test Dec 5 instead of Dec 3 — stacking the run test on bike-test day, with no protocol given for either.
 
 ## What actually happened
 

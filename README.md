@@ -10,7 +10,7 @@ TikTok: [@TriDadAI](https://www.tiktok.com/@TriDadAI) · Instagram: @tridadai
 
 - `zwift-workouts/` — the bike workouts from the plan as `.zwo` files, grouped by 4-week block. Import them into Zwift and ride along.
 - `training-plan/` — the full 40-week plan (PDF).
-- `ai-coaching/` — the exact prompt all three AIs got, the launch plan for the channel, and a short guide to prompting an AI coach.
+- `ai-coaching/` — the exact prompt all three AIs got, one folder per AI with its plan and working notes, head-to-head comparisons by week, the launch plan, and a short guide to prompting an AI coach. See `ai-coaching/README.md`.
 
 ## Zwift setup
 

@@ -1,0 +1,16 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W05 Sat - 90 min Long Ride Z2</name>
+    <description>IRONMAN Montana plan, Week 5, Saturday Dec 12, 2026. Long bike, 90 min Z2. Built for FTP 160W: main block ~104W, last 15 min ~115W at the top of Z2 (90-120W), still conversational. Set Zwift FTP to 160 before riding. If the cold has moved below the neck (fever, chest, body aches), skip it.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 5"/>
+    </tags>
+    <workout>
+        <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.62"/>
+        <SteadyState Duration="3600" Power="0.65"/>
+        <SteadyState Duration="900" Power="0.72"/>
+        <Cooldown Duration="300" PowerLow="0.70" PowerHigh="0.45"/>
+    </workout>
+</workout_file>

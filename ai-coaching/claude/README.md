@@ -4,6 +4,8 @@ Status: plan received Nov 30, 2026 — first as a poster (`poster.jpg`, transcri
 in `plan.md`), then as a full week-by-week plan (`week-by-week-plan.md`,
 verbatim, 37 weeks Nov 30, 2026 → Aug 15, 2027, with Nov 9–29 as the base).
 
+![Claude plan poster — IRONMAN Montana 37 weeks](poster.jpg)
+
 ## What it got right vs the Muse plan
 
 - Quantified progressions no other plan gives in one place: long ride 1:00 → 6:30 (Week 33), long run 3 mi → 18 mi (Week 32), swim 3,000 → 8,500 yd/week by June — and peak long ride / peak long run deliberately never in the same week.

@@ -4,7 +4,9 @@ Muse is the control in this experiment — the plan actually being followed.
 
 ## The plan
 
-`plan.md` points to the 40-week plan, with the measured numbers so far. The full plan is the PDF in `../training-plan/`.
+`plan.md` points to the 40-week plan, with the measured numbers so far. The full plan is the PDF in `../training-plan/`. The wall poster is `poster.jpg` (24×36 in print version: `poster.pdf`).
+
+![Muse plan poster — IRONMAN Montana 40 weeks](poster.jpg)
 
 ## How it was built
 

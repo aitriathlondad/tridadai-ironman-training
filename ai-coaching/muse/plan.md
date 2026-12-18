@@ -2,6 +2,7 @@
 
 The Muse plan is the control — the one actually being followed.
 
+Poster: [`poster.jpg`](poster.jpg) (24×36 in print version: [`poster.pdf`](poster.pdf))
 Full plan: [`../training-plan/ironman-montana-40-week-plan.pdf`](../training-plan/ironman-montana-40-week-plan.pdf)
 What actually happened, week by week: [`../training-plan/training-log.md`](../training-plan/training-log.md) (updated Dec 16, 2026, Week 6 in progress)
 

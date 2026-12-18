@@ -4,6 +4,8 @@ Status: plan received Nov 30, 2026 — first as a poster (`poster.jpg`, transcri
 in `plan.md`), then as a full week-by-week rolling plan (`week-by-week-plan.md`,
 verbatim, 40 weeks Nov 9, 2026 → Aug 15, 2027).
 
+![ChatGPT plan poster — Road to IRONMAN Montana 2027](poster.jpg)
+
 ## What it got right vs the Muse plan
 
 - Uses the prompt's inputs: CSS ~1:42, Dallas Dec 6–10 and Cancun Feb 11–15 handled explicitly, Kickr + Zwift winter setup, ankle/calf protection, and the overbiking lesson from the 70.3s.

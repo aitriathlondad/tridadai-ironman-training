@@ -4,7 +4,7 @@ The Muse plan is the control — the one actually being followed.
 
 Poster: [`poster.jpg`](poster.jpg) (24×36 in print version: [`poster.pdf`](poster.pdf))
 Full plan: [`../training-plan/ironman-montana-40-week-plan.pdf`](../training-plan/ironman-montana-40-week-plan.pdf)
-What actually happened, week by week: [`../training-plan/training-log.md`](../training-plan/training-log.md) (updated Dec 16, 2026, Week 6 in progress)
+What actually happened, week by week: [`../training-plan/training-log.md`](../training-plan/training-log.md) (updated Dec 28, 2026, Week 7 closed, Week 8 deload)
 
 ## Measured numbers so far
 
@@ -18,5 +18,8 @@ What actually happened, week by week: [`../training-plan/training-log.md`](../tr
 - Week 4 onward: swim Mondays, bike Tuesdays (swapped so legs get a full recovery day after Sunday's long run).
 - Zwift workouts for Weeks 1–4 are in `../zwift-workouts/weeks-01-04/`; the Week 5 Saturday long ride is in `../zwift-workouts/weeks-05-08/`.
 - **No ERG for Base Z2 bikes** (Dec 12, 2026): free-ride by power and hold the 120 W Z2 ceiling yourself. No `.zwo` files for easy rides; revisit ERG when Build intervals arrive.
-- Week 5 was Dallas travel (Dec 6–10): hotel pool swim, Peloton spin, optional run that fit — 4.7 h recorded, nothing stacked. Week 6 (Dec 14–20) is ~5 h planned: long bike 1:45 Z2, long run 40 min.
+- Week 5 was Dallas travel (Dec 6–10): hotel pool swim, Peloton spin, optional run that fit — 4.7 h recorded, nothing stacked. Week 6 (Dec 14–20) closed at 5.2 h: long bike 1:45 at avg 124 W (a touch over ceiling), long run 40 min.
+- Week 7 Christmas travel (Dec 21–27) closed clean at 3.3 h: no pool Mon–Thu, Thu run dropped for cold/wind with no make-up, Sat 2-hour bike at avg 115 W under ceiling, Sun 45-min run at ~9:28/mi, ankle good. Week 8 (Dec 28–Jan 3) is a deload, ~3.5 h.
+- Left-leg tingling on long trainer rides (from Dec 19): standing/moving breaks every 10–15 min clear it and are routine; sit 1–2 cm back + eyes-up form tests; worn yellow SPD-SL cleats to replace; fresh bike fit likely late January (Week 12) before Build.
+- Run zones by feel until Week 12: provisional easy HR 118–132 is too low for a natural stride (Dec 27: 9:28/mi, HR 160, didn't feel hard) — talk test + walk breaks govern, no forced slow jog.
 - A missed session is gone, never stacked onto the next day (Thu Dec 3 baseline missed for work, done clean Friday instead).

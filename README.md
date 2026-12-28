@@ -4,7 +4,7 @@ One dad. Three AI coaches. One Ironman.
 
 I'm training for the inaugural IRONMAN Montana in Great Falls — Sunday, August 15, 2027 (2.4-mile swim, 112-mile bike, 26.2-mile run). Three AIs (Muse, ChatGPT, Claude) each built a plan from the same brief. I only follow ONE of them — the Muse plan — and the other two are the comparison. Every week I show where they agreed, where they disagreed, and what actually happened.
 
-Registered Dec 9, 2026. Currently in Week 6 (Dec 14–20, 2026), Base phase.
+Registered Dec 9, 2026. Currently in Week 8 (Dec 28, 2026–Jan 3, 2027), Base deload — Week 7 Christmas travel closed clean at 3.3 h with a 2-hour bike and 45-min run anchor weekend.
 Measured anchors: swim CSS 1:42.0/100 yd (Nov 24), bike FTP 160 W (Dec 5).
 
 TikTok: [@TriDadAI](https://www.tiktok.com/@TriDadAI) · Instagram: @tridadai

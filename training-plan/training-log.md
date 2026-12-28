@@ -1,6 +1,6 @@
 # Training log — what actually happened
 
-Updated Dec 16, 2026. Weeks run Monday–Sunday; Week 1 starts Mon Nov 9, 2026.
+Updated Dec 28, 2026. Weeks run Monday–Sunday; Week 1 starts Mon Nov 9, 2026.
 Actuals are from Strava (athlete record) plus the training-chat notes where
 Strava doesn't carry the detail (test blocks, fueling, ankle/shoe checks).
 Planned sessions that were missed are listed as missed — a missed session is
@@ -63,7 +63,7 @@ make up for travel.
 - Sat Dec 12: **90-min Z2 long bike**, 26.91 mi, avg 111 W, HR 125, using `W05-Sat-90min-Long-Ride-Z2.zwo` (built for FTP 160: main ~104 W, last 15 min ~115 W). Fueling: one Skratch + one regular GU gel, both sat well — gut training on track.
 - Sun Dec 13: Long run, 3.75 mi, 40 min, HR 151 (planned 35 min; came in a little longer). Ankle stayed happy.
 
-### Week 6 — Dec 14–20, 2026 (in progress, ~5 h planned)
+### Week 6 — Dec 14–20, 2026 (5.2 h recorded)
 
 Base continues, small step up: long bike 90 min → 1:45, long run 35 → 40 min.
 **No ERG for Base bikes** (Doug's call, Dec 12): free-ride by power and hold
@@ -73,10 +73,27 @@ No Week 6 `.zwo` files for easy rides; ERG revisits when Build intervals arrive.
 - Mon Dec 14: Lunch swim, 35 min, 1,400 yd (200 warm-up, 4×50 drills, 8×100, 200 cool-down, 35:25 door to door). Forgot the watch; yardage and clock are the record.
 - Tue Dec 15: Easy bike Z2, 60 min (top of the 45–60 min range), 15.71 mi, avg 109 W, HR 115, free-ride by power.
 - Wed Dec 16: Rest day — mobility and ankle prehab only.
-- Thu Dec 17: Planned early optional easy run, 30–40 min — first session to drop if the week feels heavy.
-- Fri Dec 18: Planned lunch run or strength, easy spin later in the day.
-- Sat Dec 19: Planned long bike, 1:45 Z2, fuel it — gels are part of the session now.
-- Sun Dec 20: Planned long run, 40 min, walk breaks as needed.
+- Thu Dec 17: Optional easy run done, 41 min, 3.67 mi, HR 139.
+- Fri Dec 18: Easy Zwift spin, 30 min, 6.42 mi, avg 95 W.
+- Sat Dec 19: **Long bike 1:45 Z2 done**, 32.04 mi, avg 124 W, HR 128 — a touch over the 120 W ceiling, which is exactly the pacing lesson free-ride Base is meant to teach. Fueling: Skratch Super High-Carb bottle sipped steady + one caffeine-free GU at ~60 min, both sat well; Super High-Carb is the default long-ride bottle from here. New flag: left-leg tingling/numbness on long trainer rides, starting in the quad ~50+ min in and traveling to the foot (same side as the old ankle strain).
+- Sun Dec 20: Long run done, 40 min, 4.00 mi, HR 143. Left ankle/knee felt a little off at the end, then quiet through Christmas week — that shaped the conservative Week 7.
+
+### Week 7 — Dec 21–27, 2026 (3.3 h recorded, Christmas travel week)
+
+Family Christmas travel Dec 20–24, home Christmas Eve. No pool access Mon–Thu
+and running was the only option, so the week was deliberately conservative:
+protect the ankle, drop sessions cleanly, keep the two weekend anchors.
+Nothing was stacked to make up for travel.
+
+- Mon Dec 21: No run, no pool — mobility/ankle prehab and walking only. Deliberately not replacing the swim with a run the day after the long run, with the ankle/knee having felt off on Sunday.
+- Tue Dec 22: Rest/travel (Chicago overnight). Bike dropped, not stacked; walking around the city counts as movement.
+- Wed Dec 23: Rest after the early train home.
+- Thu Dec 24: Optional run **dropped** — travel home, no gym access, very cold and windy. No make-up.
+- Fri Dec 25: Christmas Day, light/off by plan. Optional easy spin done instead of a run (zero ankle load, sets up Saturday): 30 min, 8.22 mi, avg 99 W, HR 104. Also bike-form check day: side-view video + 2023 fit sheet reviewed. Saddle height/pelvis/back/elbows sound; head hangs looking down (practice eyes-up); hip angle closes hard at the top of the stroke sitting forward on the Adamo nose — a possible tingling contributor. Tests: standing breaks, sit 1–2 cm back, no saddle-height change yet. Yellow SPD-SL cleats (6° float) are worn — mark position, replace. Fresh bike fit likely in about a month (Week 12, Jan 25–31, suggested — before Build).
+- Sat Dec 26: **2-hour long bike anchor done**, 33.50 mi, avg 115 W, HR 117 — under the 120 W ceiling this time, felt "pretty easy mostly." Tingling still occurred but subsided with moving/standing breaks, so standing every 10–15 min is now routine on long rides pending the fresh fit. Fueling: two Skratch Super High-Carb bottles (~105 g carbs total, no gels).
+- Sun Dec 27: **Long run done**, 45 min, 4.75 mi, ~9:28/mi, avg HR 160 / max 170, plus a 4-min walk cool-down. Went a little harder than intended and HR ran escalated, but it didn't feel hard; ankle felt good, legs tired and a little tight after — expected the day after a 2-hour ride. Read: the provisional easy HR zones (118–132) are too low for a natural stride (same story as the Dec 4 baseline) — govern runs by feel/talk test + walk breaks until the Week 12 run threshold test, rather than forcing a slow, bouncy jog.
+
+Week 7 closed clean. **Week 8 (Dec 28–Jan 3) is a deload**, ~3.5 h: Mon lunch swim 25–30 min easy drills only, Tue easy bike 30–45 min Z1–Z2 or rest, Wed rest, Thu optional 20–25 min run, Fri easy spin, Sat long bike ~1:30, Sun long run ~35 min.
 
 ## Plan changes so far
 
@@ -86,3 +103,6 @@ No Week 6 `.zwo` files for easy rides; ERG revisits when Build intervals arrive.
 - **No ERG for Base Z2 bikes** (Dec 12) — free-ride by power, hold the 120 W ceiling; revisit ERG in Build.
 - **Dallas week adapted, not forced** — pool and hotel bike used as available, optional run only if it fit, nothing stacked.
 - **Swims are landing in Strava** (Nov 10 onward), alongside Apple Health — the earlier "swims won't appear in Strava" note no longer holds.
+- **Left-leg tingling management** (Dec 19 → Dec 26): onset ~50+ min into long trainer rides, quad to foot. Standing/moving breaks every 10–15 min clear it and are now routine; sit 1–2 cm back on the saddle and eyes-up are the form tests; fresh bike fit likely late January (Week 12) before Build volume.
+- **Run HR zones recalibrated by feel** (Dec 27): provisional easy 118–132 bpm doesn't match a natural stride (~9:28/mi at HR 160 without feeling hard). Feel/talk test + walk breaks govern until the Week 12 threshold test.
+- **Christmas week adapted, not forced** (Dec 21–27): no pool, ankle protected Mon–Thu, Thu run dropped for cold/wind with no make-up, weekend anchors (2 h bike, 45-min run) kept and clean.

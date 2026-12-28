@@ -1,6 +1,6 @@
 # Nutrition — picks so far
 
-Updated Dec 16, 2026 (Week 6). What I'm actually taking, eating, and fueling
+Updated Dec 28, 2026 (Week 8 deload). What I'm actually taking, eating, and fueling
 with on the build to IRONMAN Montana — picks, verdicts, and the gut-training
 log. Nothing here is sponsored; if it changes, the change gets dated.
 
@@ -34,6 +34,8 @@ back half.
 - **Nov 29, 2026** (75-min Z2 ride): one GU Strawberry Banana at ~30 min + one 20 oz bottle with Liquid I.V. Gel tolerated.
 - **Dec 5, 2026** (FTP test, 60 min): no gel — breakfast covers an hour; caffeine skipped on purpose.
 - **Dec 12, 2026** (90-min Z2 long bike): one Skratch + one regular GU. Both sat well, no issues. Dose can keep building as rides lengthen.
+- **Dec 19, 2026** (1:45 Z2 long bike): Skratch Super High-Carb bottle sipped steady + one caffeine-free GU at ~60 min. Sat well — Super High-Carb is the default long-ride bottle from here, and it replaces a gel vs regular hydration mix.
+- **Dec 26, 2026** (2-hour Z2 long bike): two Skratch Super High-Carb bottles, ~105 g carbs total (~52 g/hour, top of the 40–50 g/hour target band), no gels. Ride felt pretty easy at avg 115 W.
 
 ## Everyday food picks
 

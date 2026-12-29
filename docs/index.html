@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriDadAI — IRONMAN Montana Training Dashboard</title>
+<meta name="description" content="Doug's 40-week training plan, workout history, fitness anchors and projections for IRONMAN Montana, Aug 15, 2027 in Great Falls.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">TriDadAI</p>
+    <h1>IRONMAN Montana</h1>
+    <p class="sub">August 15, 2027 · Great Falls, Montana</p>
+    <p class="course" id="course"></p>
+    <div class="stats">
+      <div class="stat"><span class="num" id="countdown">–</span><span class="lbl">days to race day</span></div>
+      <div class="stat"><span class="num" id="current-week">–</span><span class="lbl">of 40 weeks</span></div>
+      <div class="stat"><span class="num" id="phase-now">–</span><span class="lbl">current phase</span></div>
+    </div>
+    <p class="mantra">Bike patient. Run strong.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="history">
+    <h2>Workout history</h2>
+    <p class="lede">Actual recorded hours per week against plan targets. Missed sessions are dropped, never stacked — travel weeks (Dallas W5, Christmas W7) show up honestly.</p>
+    <div id="chart" role="img" aria-label="Bar chart of actual versus planned training hours per week"></div>
+    <p class="fine">Planned targets shown where the plan specifies them (Weeks 6–12, peak Week 36). Other weeks follow the phase ramp below.</p>
+    <h3>Key sessions</h3>
+    <ul class="sessions" id="key-sessions"></ul>
+  </section>
+
+  <section id="anchors">
+    <h2>Fitness anchors</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Bike FTP</h3>
+        <p class="big" id="ftp-watts"></p>
+        <p class="fine" id="ftp-tested"></p>
+        <table id="ftp-zones"></table>
+      </div>
+      <div class="card">
+        <h3>Swim CSS</h3>
+        <p class="big" id="css-pace"></p>
+        <p class="fine" id="css-tested"></p>
+        <p id="css-easy"></p>
+      </div>
+      <div class="card">
+        <h3>Run</h3>
+        <p id="run-status"></p>
+        <p class="fine" id="retests"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan">
+    <h2>The 40-week plan</h2>
+    <p class="lede">Week 1 started Monday, November 9, 2026. Volume ramps from ~3 h/week to a 12.5 h peak in Week 36, with a deload every fourth week.</p>
+    <div id="phases"></div>
+    <p class="fine">* Phase hour ranges marked with an asterisk are approximate ramps; exact weekly targets are listed for Weeks 6–13 and peak Week 36.</p>
+    <h3>Warm-up races</h3>
+    <ul class="sessions" id="warmups"></ul>
+  </section>
+
+  <section id="structure">
+    <h2>Weekly structure</h2>
+    <p class="lede">How the training week is shaped as the build progresses. Monday swim and the Saturday/Sunday long sessions are the fixed anchors.</p>
+    <div class="table-scroll"><table id="structure-table"></table></div>
+  </section>
+
+  <section id="projections">
+    <h2>Projections</h2>
+    <p class="lede"><strong>Estimates and scenarios, not promises.</strong> Ranges with assumptions stated; they get revised at every retest.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>FTP by August</h3>
+        <p class="big" id="ftp-proj"></p>
+        <p class="fine" id="ftp-proj-note"></p>
+      </div>
+      <div class="card wide">
+        <h3>Finish-time scenarios</h3>
+        <table id="finish-table"></table>
+        <p class="fine" id="finish-note"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>TriDadAI — one plan followed, three AIs compared. Source data: <a href="https://github.com/aitriathlondad/tridadai-ironman-training/blob/main/training-plan/training-log.md">training log</a> · <a href="https://github.com/aitriathlondad/tridadai-ironman-training">repository</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

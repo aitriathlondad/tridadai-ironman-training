@@ -39,7 +39,21 @@ h1 { margin: 6px 0 2px; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; }
 .stat .lbl { color: var(--muted); font-size: .85rem; }
 .mantra { margin: 22px 0 0; font-style: italic; color: #d7e2f2; }
 main { padding: 10px 20px 40px; }
-section { margin-top: 42px; }
+section { margin-top: 42px; scroll-margin-top: 64px; }
+.topnav {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(11, 21, 38, .94); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+.topnav .wrap {
+  display: flex; flex-wrap: wrap; gap: 4px 22px;
+  padding-top: 12px; padding-bottom: 12px;
+}
+.topnav a {
+  color: var(--text); text-decoration: none; font-weight: 600; font-size: .95rem;
+}
+.topnav a:hover { color: var(--maize); }
+html { scroll-behavior: smooth; }
 h2 {
   font-size: 1.55rem; margin: 0 0 8px; padding-bottom: 6px;
   border-bottom: 2px solid var(--maize); display: inline-block;

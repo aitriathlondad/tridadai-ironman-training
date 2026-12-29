@@ -153,3 +153,20 @@
     if (e.key === "Escape") setOpen(false);
   });
 })();
+
+// Reliable in-page navigation (Safari anchor quirks)
+(function () {
+  document.querySelectorAll('.menu a[href^="#"], .brand[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var id = a.getAttribute("href").slice(1);
+      var target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      var nav = document.querySelector(".topnav");
+      var offset = nav ? nav.offsetHeight + 8 : 0;
+      var y = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: Math.max(y, 0), behavior: "smooth" });
+      if (history.pushState) history.pushState(null, "", "#" + id);
+    });
+  });
+})();

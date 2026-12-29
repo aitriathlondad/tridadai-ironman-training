@@ -24,7 +24,7 @@ header {
   padding: 44px 0 34px;
 }
 .kicker {
-  margin: 0; letter-spacing: .22em; text-transform: uppercase;
+  margin: 0; letter-spacing: .08em;
   color: var(--maize); font-weight: 700; font-size: .85rem;
 }
 h1 { margin: 6px 0 2px; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; }

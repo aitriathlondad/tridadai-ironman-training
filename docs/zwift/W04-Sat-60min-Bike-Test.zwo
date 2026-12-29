@@ -1,0 +1,16 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W04 Sat - 60 min Bike Test</name>
+    <description>IRONMAN Montana plan, Week 4 (Nov 30-Dec 6, 2026). BIKE TEST on the KICKR: 20 min easy, 20 min steady at the hardest effort you can sustain evenly, 20 min easy. The middle 20 min is a FreeRide block - ERG is off, so ride by feel and hold the hardest even pace you can. Record average power for the middle 20 min: that number x 0.95 is your working FTP until the Week 12 retest. Update your Zwift FTP with it after the test.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 4"/>
+        <tag name="FTP Test"/>
+    </tags>
+    <workout>
+        <Warmup Duration="1200" PowerLow="0.45" PowerHigh="0.60"/>
+        <FreeRide Duration="1200"/>
+        <Cooldown Duration="1200" PowerLow="0.60" PowerHigh="0.40"/>
+    </workout>
+</workout_file>

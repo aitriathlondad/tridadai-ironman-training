@@ -1,0 +1,15 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W02 Sat - 60 min Long Ride Z2</name>
+    <description>IRONMAN Montana plan, Week 2 (Nov 16-22, 2026). Long bike, 60 min Z2. Practice eating 40-50 g carbs during the hour - gut training starts now, at low stakes. Power targets are % of your Zwift FTP.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 2"/>
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.62"/>
+        <SteadyState Duration="3000" Power="0.65"/>
+        <Cooldown Duration="300" PowerLow="0.62" PowerHigh="0.45"/>
+    </workout>
+</workout_file>

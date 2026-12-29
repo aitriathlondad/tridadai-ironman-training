@@ -137,6 +137,6 @@ a { color: var(--maize); }
   padding: 10px 12px; border-bottom: 1px solid var(--line);
 }
 .week .dow { font-weight: 800; color: var(--muted); min-width: 38px; }
-.week li.today { background: var(--panel-2); border-radius: 10px; border-bottom-color: transparent; }
+.week li.today { background: var(--panel-2); border-radius: 10px; border-bottom-color: var(--line); }
 .week li.today .dow { color: var(--maize); }
 .week li.done { color: var(--muted); }

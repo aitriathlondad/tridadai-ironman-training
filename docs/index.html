@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TriDadAI — IRONMAN Montana Training Dashboard</title>
 <meta name="description" content="Doug's 40-week training plan, workout history, fitness anchors and projections for IRONMAN Montana, Aug 15, 2027 in Great Falls.">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <nav class="topnav">
@@ -22,6 +22,7 @@
       <a href="#structure">Weekly Structure</a>
       <a href="#projections">Projections</a>
       <a href="#zwift">Zwift Files</a>
+      <a href="#make-your-own">Make Your Own</a>
     </div>
   </div>
 </nav>
@@ -135,6 +136,15 @@
     </ul>
     <p class="fine">Base long rides are ridden free-ride by power (no ERG) as pacing practice, so later Base weeks may not add files. Interval files return with Build in February.</p>
   </section>
+  <section id="make-your-own">
+    <h2>Make your own</h2>
+    <p class="lede">Want a dashboard like this for your own race? Copy this prompt into Muse, ChatGPT, or your AI of choice. It interviews you for your race, plan, and numbers, then builds your version — same structure, your data, hosted free on GitHub Pages.</p>
+    <div class="prompt-actions">
+      <button class="btn" id="copy-prompt" type="button">Copy the prompt</button>
+      <a class="btn" href="make-your-own-prompt.md" download>Download as .md</a>
+    </div>
+    <textarea id="prompt-text" readonly rows="14" aria-label="Prompt to copy into your AI assistant"></textarea>
+  </section>
 </main>
 
 <footer>
@@ -143,7 +153,7 @@
   </div>
 </footer>
 
-<script src="data.js?v=8"></script>
-<script src="app.js?v=8"></script>
+<script src="data.js?v=9"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

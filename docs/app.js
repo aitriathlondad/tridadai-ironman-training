@@ -197,3 +197,27 @@
   document.getElementById("quote-text").textContent = "\u201C" + q.text + "\u201D";
   document.getElementById("quote-author").textContent = "— " + q.author;
 })();
+
+// Make-your-own prompt: load, copy
+(function () {
+  const box = document.getElementById("prompt-text");
+  const btn = document.getElementById("copy-prompt");
+  if (!box || !btn) return;
+  fetch("make-your-own-prompt.md")
+    .then(function (r) { return r.text(); })
+    .then(function (t) { box.value = t; })
+    .catch(function () { box.value = "Could not load the prompt here — use the Download button instead."; });
+  btn.addEventListener("click", function () {
+    function done() {
+      btn.textContent = "Copied ✓";
+      setTimeout(function () { btn.textContent = "Copy the prompt"; }, 2000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(box.value).then(done).catch(function () {
+        box.select(); document.execCommand("copy"); done();
+      });
+    } else {
+      box.select(); document.execCommand("copy"); done();
+    }
+  });
+})();

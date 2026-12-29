@@ -147,3 +147,17 @@ a { color: var(--maize); }
 }
 .quote p { margin: 0; font-size: 1.12rem; font-style: italic; line-height: 1.5; }
 .quote cite { display: block; margin-top: 8px; color: var(--maize); font-style: normal; font-weight: 700; font-size: .92rem; }
+.prompt-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.btn {
+  background: var(--maize); color: #0b1526; border: none; border-radius: 10px;
+  padding: 11px 18px; font-weight: 800; font-size: .98rem; cursor: pointer;
+  text-decoration: none; display: inline-block;
+}
+.btn:hover { filter: brightness(1.08); }
+#prompt-text {
+  width: 100%; box-sizing: border-box;
+  background: var(--panel); color: var(--muted);
+  border: 1px solid var(--line); border-radius: 12px;
+  padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: .82rem; line-height: 1.5; resize: vertical;
+}

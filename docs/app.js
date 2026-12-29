@@ -127,3 +127,29 @@
   ].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("");
   $("finish-note").textContent = f.assumption;
 })();
+
+// Hamburger menu toggle
+(function () {
+  const burger = document.getElementById("burger");
+  const menu = document.getElementById("menu");
+  if (!burger || !menu) return;
+  function setOpen(open) {
+    menu.classList.toggle("open", open);
+    burger.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  burger.addEventListener("click", function (e) {
+    e.stopPropagation();
+    setOpen(!menu.classList.contains("open"));
+  });
+  menu.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") setOpen(false);
+  });
+  document.addEventListener("click", function (e) {
+    if (!menu.contains(e.target)) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+})();

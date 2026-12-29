@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TriDadAI — IRONMAN Montana Training Dashboard</title>
 <meta name="description" content="Doug's 40-week training plan, workout history, fitness anchors and projections for IRONMAN Montana, Aug 15, 2027 in Great Falls.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <nav class="topnav">
@@ -15,6 +15,7 @@
       <span></span><span></span><span></span>
     </button>
     <div class="menu" id="menu">
+      <a href="#this-week">This Week</a>
       <a href="#workout-history">Workout History</a>
       <a href="#anchors">Fitness Anchors</a>
       <a href="#plan">40-Week Plan</a>
@@ -40,6 +41,12 @@
 </header>
 
 <main class="wrap">
+  <section id="this-week">
+    <h2>This week</h2>
+    <p class="lede" id="this-week-label"></p>
+    <ul class="week" id="this-week-days"></ul>
+  </section>
+
   <section id="workout-history">
     <h2>Workout history</h2>
     <p class="lede">Actual recorded hours per week against plan targets. Missed sessions are dropped, never stacked — travel weeks (Dallas W5, Christmas W7) show up honestly.</p>
@@ -132,7 +139,7 @@
   </div>
 </footer>
 
-<script src="data.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="data.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -170,3 +170,19 @@
     });
   });
 })();
+
+// This week's plan
+(function () {
+  const tw = DASHBOARD_DATA.thisWeek;
+  if (!tw) return;
+  document.getElementById("this-week-label").textContent = tw.label;
+  const today = new Date();
+  const iso = today.getFullYear() + "-" +
+    String(today.getMonth() + 1).padStart(2, "0") + "-" +
+    String(today.getDate()).padStart(2, "0");
+  document.getElementById("this-week-days").innerHTML = tw.days.map(function (d) {
+    const cls = d.date === iso ? "today" : (d.done ? "done" : "");
+    const mark = d.done ? " ✓" : (d.date === iso ? " · today" : "");
+    return `<li class="${cls}"><span class="dow">${d.day}</span><span>${d.session}${mark}</span></li>`;
+  }).join("");
+})();

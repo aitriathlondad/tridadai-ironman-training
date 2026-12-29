@@ -20,6 +20,21 @@ const DASHBOARD_DATA = {
   // Week 1 starts Monday Nov 9, 2026. Weeks run Mon–Sun.
   planStart: "2026-11-09",
 
+  // This week's day-by-day plan — update every Monday.
+  thisWeek: {
+    week: 8,
+    label: "Week 8 · Dec 28 – Jan 3 · Deload",
+    days: [
+      { day: "Mon", date: "2026-12-28", session: "Swim 25–30 min easy, drills only", done: true },
+      { day: "Tue", date: "2026-12-29", session: "Bike 30–45 min easy Z1–low Z2 (cap 120W) or rest · lunch strength 20 min" },
+      { day: "Wed", date: "2026-12-30", session: "Rest + ankle prehab / mobility" },
+      { day: "Thu", date: "2026-12-31", session: "Run 20–25 min easy" },
+      { day: "Fri", date: "2027-01-01", session: "Technique swim 25–30 min (check holiday pool hours)" },
+      { day: "Sat", date: "2027-01-02", session: "Long bike 1:30 Z2, standing breaks every 10–15 min" },
+      { day: "Sun", date: "2027-01-03", session: "Long run 35 min easy, walk breaks as needed" },
+    ],
+  },
+
   phases: [
     { name: "Foundation / Tests", weeks: [1, 4],   hours: "~3 h/wk",        note: "Baseline tests: swim CSS, bike FTP, run baseline." },
     { name: "Base",               weeks: [5, 12],  hours: "5.0–6.5 h/wk",   note: "Aerobic volume, free-ride Z2 by power (no ERG), deload + retest in Week 12." },

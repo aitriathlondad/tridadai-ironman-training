@@ -186,3 +186,14 @@
     return `<li class="${cls}"><span class="dow">${d.day}</span><span>${d.session}${mark}</span></li>`;
   }).join("");
 })();
+
+// Quote of the day (rotates by calendar date)
+(function () {
+  const quotes = DASHBOARD_DATA.quotes;
+  if (!quotes || !quotes.length) return;
+  const now = new Date();
+  const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+  const q = quotes[dayNumber % quotes.length];
+  document.getElementById("quote-text").textContent = "\u201C" + q.text + "\u201D";
+  document.getElementById("quote-author").textContent = "— " + q.author;
+})();

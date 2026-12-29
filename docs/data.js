@@ -20,6 +20,24 @@ const DASHBOARD_DATA = {
   // Week 1 starts Monday Nov 9, 2026. Weeks run Mon–Sun.
   planStart: "2026-11-09",
 
+  // Quote of the day — Prefontaine and Bowerman, rotating daily.
+  quotes: [
+    { text: "To give anything less than your best is to sacrifice the gift.", author: "Steve Prefontaine" },
+    { text: "If you have a body, you are an athlete.", author: "Bill Bowerman" },
+    { text: "A lot of people run a race to see who is fastest. I run to see who has the most guts.", author: "Steve Prefontaine" },
+    { text: "The idea that the harder you work, the better you're going to be is just garbage. The greatest improvement is made by the man or woman who works most intelligently.", author: "Bill Bowerman" },
+    { text: "Somebody may beat me, but they are going to have to bleed to do it.", author: "Steve Prefontaine" },
+    { text: "Victory is in having done your best. If you've done your best, you've won.", author: "Bill Bowerman" },
+    { text: "I'm going to work so that it's a pure guts race at the end, and if it is, I am the only one who can win it.", author: "Steve Prefontaine" },
+    { text: "There's no such thing as bad weather, just soft people.", author: "Bill Bowerman" },
+    { text: "Some people create with words or with music or with a brush and paints. I like to make something beautiful when I run.", author: "Steve Prefontaine" },
+    { text: "The athlete makes himself, the coach doesn't make the athlete.", author: "Bill Bowerman" },
+    { text: "Don't let fatigue make you a coward.", author: "Steve Prefontaine" },
+    { text: "If there are limits to what we can do, I don't know what they are.", author: "Bill Bowerman" },
+    { text: "Over the years, I've given myself a thousand reasons to keep running, but it always comes back to where it started. It comes down to self-satisfaction and a sense of achievement.", author: "Steve Prefontaine" },
+    { text: "Everything you need is already inside.", author: "Bill Bowerman" },
+  ],
+
   // This week's day-by-day plan — update every Monday.
   thisWeek: {
     week: 8,

@@ -140,3 +140,10 @@ a { color: var(--maize); }
 .week li.today { background: var(--panel-2); border-radius: 10px; border-bottom-color: var(--line); }
 .week li.today .dow { color: var(--maize); }
 .week li.done { color: var(--muted); }
+.quote {
+  margin: 26px 0 0; padding: 16px 20px;
+  border-left: 4px solid var(--maize);
+  background: rgba(255,255,255,.05); border-radius: 0 12px 12px 0;
+}
+.quote p { margin: 0; font-size: 1.12rem; font-style: italic; line-height: 1.5; }
+.quote cite { display: block; margin-top: 8px; color: var(--maize); font-style: normal; font-weight: 700; font-size: .92rem; }

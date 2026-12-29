@@ -3,7 +3,7 @@
 // All numbers on the dashboard live here. When the training log
 // gets its weekly update, update `actualHours`, `keySessions`,
 // and `anchors` below in the same commit.
-// Last updated: Dec 28, 2026 (Week 8, deload).
+// Last updated: Dec 29, 2026 (Week 8, deload).
 // ============================================================
 
 const DASHBOARD_DATA = {
@@ -26,7 +26,7 @@ const DASHBOARD_DATA = {
     label: "Week 8 · Dec 28 – Jan 3 · Deload",
     days: [
       { day: "Mon", date: "2026-12-28", session: "Swim 25–30 min easy, drills only", done: true },
-      { day: "Tue", date: "2026-12-29", session: "Bike 30–45 min easy Z1–low Z2 (cap 120W) or rest · lunch strength 20 min" },
+      { day: "Tue", date: "2026-12-29", session: "Bike 30–45 min easy Z1–low Z2 (cap 120W) or rest · lunch strength 20 min", done: true },
       { day: "Wed", date: "2026-12-30", session: "Rest + ankle prehab / mobility" },
       { day: "Thu", date: "2026-12-31", session: "Run 20–25 min easy" },
       { day: "Fri", date: "2027-01-01", session: "Technique swim 25–30 min (check holiday pool hours)" },
@@ -62,7 +62,7 @@ const DASHBOARD_DATA = {
   // Actual recorded hours per week, from training-plan/training-log.md.
   // Add a week here as it closes; null = week not finished yet.
   actualHours: {
-    1: 2.4, 2: 2.0, 3: 2.9, 4: 2.6, 5: 4.7, 6: 5.2, 7: 3.3,
+    1: 2.4, 2: 2.0, 3: 2.9, 4: 2.6, 5: 4.7, 6: 5.2, 7: 3.3, 8: 1.2,
   },
 
   keySessions: [

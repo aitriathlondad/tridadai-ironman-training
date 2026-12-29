@@ -1,6 +1,6 @@
 # Training log — what actually happened
 
-Updated Dec 28, 2026. Weeks run Monday–Sunday; Week 1 starts Mon Nov 9, 2026.
+Updated Dec 29, 2026. Weeks run Monday–Sunday; Week 1 starts Mon Nov 9, 2026.
 Actuals are from Strava (athlete record) plus the training-chat notes where
 Strava doesn't carry the detail (test blocks, fueling, ankle/shoe checks).
 Planned sessions that were missed are listed as missed — a missed session is
@@ -93,7 +93,15 @@ Nothing was stacked to make up for travel.
 - Sat Dec 26: **2-hour long bike anchor done**, 33.50 mi, avg 115 W, HR 117 — under the 120 W ceiling this time, felt "pretty easy mostly." Tingling still occurred but subsided with moving/standing breaks, so standing every 10–15 min is now routine on long rides pending the fresh fit. Fueling: two Skratch Super High-Carb bottles (~105 g carbs total, no gels).
 - Sun Dec 27: **Long run done**, 45 min, 4.75 mi, ~9:28/mi, avg HR 160 / max 170, plus a 4-min walk cool-down. Went a little harder than intended and HR ran escalated, but it didn't feel hard; ankle felt good, legs tired and a little tight after — expected the day after a 2-hour ride. Read: the provisional easy HR zones (118–132) are too low for a natural stride (same story as the Dec 4 baseline) — govern runs by feel/talk test + walk breaks until the Week 12 run threshold test, rather than forcing a slow, bouncy jog.
 
-Week 7 closed clean. **Week 8 (Dec 28–Jan 3) is a deload**, ~3.5 h: Mon lunch swim 25–30 min easy drills only, Tue easy bike 30–45 min Z1–Z2 or rest, Wed rest, Thu optional 20–25 min run, Fri easy spin, Sat long bike ~1:30, Sun long run ~35 min.
+Week 7 closed clean. **Week 8 (Dec 28–Jan 3) is a deload**, ~3.5 h: Mon lunch swim 25–30 min easy drills only, Tue easy bike 30–45 min Z1–Z2 or rest, Wed rest, Thu run 20–25 min, Fri technique swim 25–30 min, Sat long bike ~1:30, Sun long run ~35 min.
+
+### Week 8 — Dec 28, 2026–Jan 3, 2027 (1.2 h recorded so far, deload)
+
+Deload week, and the first week on the Dec 28 template change: Monday and
+Friday swims, Friday easy spin dropped.
+
+- Mon Dec 28: Lunch swim done, 32 min, 1,450 yd, HR 118.
+- Tue Dec 29: Easy Zwift bike done (Seafoam Circuit, Watopia), 40 min, 10.83 mi, avg 109 W, HR 111 — under the 120 W cap.
 
 ## Plan changes so far
 
@@ -106,3 +114,4 @@ Week 7 closed clean. **Week 8 (Dec 28–Jan 3) is a deload**, ~3.5 h: Mon lunch 
 - **Left-leg tingling management** (Dec 19 → Dec 26): onset ~50+ min into long trainer rides, quad to foot. Standing/moving breaks every 10–15 min clear it and are now routine; sit 1–2 cm back on the saddle and eyes-up are the form tests; fresh bike fit likely late January (Week 12) before Build volume.
 - **Run HR zones recalibrated by feel** (Dec 27): provisional easy 118–132 bpm doesn't match a natural stride (~9:28/mi at HR 160 without feeling hard). Feel/talk test + walk breaks govern until the Week 12 threshold test.
 - **Christmas week adapted, not forced** (Dec 21–27): no pool, ankle protected Mon–Thu, Thu run dropped for cold/wind with no make-up, weekend anchors (2 h bike, 45-min run) kept and clean.
+- **Mon + Fri swims** (Dec 28): Friday easy spin dropped; Mon is the main swim, Fri is 30–40 min technique/easy (25–30 min in this deload week). Revisit when Build Friday bike intervals arrive in February.

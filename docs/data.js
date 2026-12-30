@@ -57,8 +57,8 @@ const DASHBOARD_DATA = {
     { name: "Foundation / Tests", weeks: [1, 4],   hours: "~3 h/wk",        note: "Baseline tests: swim CSS, bike FTP, run baseline." },
     { name: "Base",               weeks: [5, 12],  hours: "5.0–6.5 h/wk",   note: "Aerobic volume, free-ride Z2 by power (no ERG), deload + retest in Week 12." },
     { name: "Build",              weeks: [13, 21], hours: "~7–9 h/wk*",     note: "Bike intervals arrive, brick runs grow, nutrition rehearsals on long rides." },
-    { name: "Build 3 — Outdoors", weeks: [22, 29], hours: "~9–11 h/wk*",    note: "Training moves outside; open-water swims on lake weekends." },
-    { name: "Peak",               weeks: [30, 36], hours: "~10–12.5 h/wk*", note: "Biggest brick W32, race simulation W34, longest run W35, peak 12.5 h in W36." },
+    { name: "Build 3 — Outdoors", weeks: [22, 29], hours: "~9–11 h/wk*",    note: "Training moves outside; Monday long swim builds to 60–75 min, third swim moves to open water on lake weekends." },
+    { name: "Peak",               weeks: [30, 36], hours: "~10–12.5 h/wk*", note: "Biggest brick W31, deload W33, longest run 2:30 in W34, recovery W35, race simulation as the final peak weekend W36 (12.5 h). Weekly open-water long swim 60–75 min." },
     { name: "Taper",              weeks: [37, 40], hours: "stepping down*", note: "Arrive in Great Falls Thu Aug 12. Race Sun Aug 15." },
   ],
 
@@ -74,7 +74,13 @@ const DASHBOARD_DATA = {
     12: { hours: 4.5,  longBike: "2:00", longRun: "45 min", note: "Deload + retests" },
     13: { hours: null, longBike: "2:45", longRun: "65 min", note: "Build 1 begins Feb 1" },
     14: { hours: null, longBike: null,   longRun: null,     note: "Cancun Feb 11–15 — planned down week, no catch-up" },
-    36: { hours: 12.5, longBike: null,   longRun: null,     note: "Peak week" },
+    30: { hours: 10.5, longBike: "5:30", longRun: "2:10" },
+    31: { hours: 11.5, longBike: "6:00", longRun: "2:20", note: "Biggest brick" },
+    32: { hours: 12.0, longBike: "5:00", longRun: "2:20" },
+    33: { hours: 7.5,  longBike: "4:30", longRun: "1:45", note: "Deload — T-Rex sprint Wed Jun 23" },
+    34: { hours: 12.0, longBike: "5:30", longRun: "2:30", note: "Longest run" },
+    35: { hours: 9.5,  longBike: "4:00", longRun: "1:40", note: "Recovery week before race sim" },
+    36: { hours: 12.5, longBike: "6:00", longRun: "1:30 brick", note: "Race simulation — final peak weekend" },
   },
 
   // Actual recorded hours per week, from training-plan/training-log.md.

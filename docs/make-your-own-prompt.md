@@ -27,6 +27,13 @@ invent any of my numbers.
 8. Which athletes or coaches should the daily quote rotate through?
 9. Do I have downloadable workout files (e.g. Zwift .zwo) to include?
 10. What is my GitHub username and what should the repository be called?
+11. What are my constraints: work schedule, injury history, weekly
+    hours I can actually sustain, and is the goal to finish, finish
+    strong, or race for a time? The plan's peak volume and taper
+    should be justified against these, not copied from a template.
+12. How is my peak and taper structured: which week is the race
+    simulation, which week is the longest run, where are the
+    recovery weeks inside Peak, and how long is the taper?
 
 ## Then build it
 
@@ -54,7 +61,11 @@ Page sections, in order:
    today highlighted automatically, completed days checked off.
 4. "Workout history": an inline-SVG bar chart of actual vs planned
    hours for every week of the plan, current week outlined, plus a
-   list of key sessions. Never use `id="history"` for a section —
+   list of key sessions. Put a tentative planned target on EVERY
+   week, not just the weeks near the start — a chart that only
+   shows targets for the first month hides the shape of the build.
+   Label them tentative and say weeks adapt to life and injury.
+   Never use `id="history"` for a section —
    it collides with the browser history object and breaks anchor
    links in Safari. Use `id="workout-history"`.
 5. "Fitness anchors": my measured numbers with test dates and zones.
@@ -82,6 +93,48 @@ Design rules:
 - Cache-bust the CSS/JS links with a version query string
   (`style.css?v=1`) and bump the number on every change, or phones
   will keep serving the old stylesheet against the new page.
+
+## Plan sanity checks (learned the hard way)
+
+Before publishing, pressure-test the plan overview the way an
+experienced coach would. These are the exact shortcomings a
+USA Triathlon Level III coach flagged in the original TriDad.AI
+plan, and the fixes that were applied:
+
+- **Recovery inside Peak.** If the plan promises a deload every
+  fourth week, Peak must obey it too. Three ascending peak weeks
+  straight into the taper is digging a hole. Load Peak in blocks
+  with a deload and/or recovery week inside it.
+- **Race simulation last.** The sim should be the final big weekend
+  before the taper, not a rehearsal followed by two bigger weeks.
+- **Longest run capped and placed.** Around 2:30 is plenty for most
+  age-groupers; do not sandwich the longest run between the two
+  biggest ride weeks.
+- **Run frequency vs long-run share.** If the template shows only
+  two runs a week with the second one "optional," the long run is
+  most of the run volume — an injury-risk profile. Show how run
+  frequency grows (3–4 runs) as the long run grows.
+- **Swim specificity.** Two short swims a week with no long-swim
+  progression will not prepare anyone for a long open-water swim.
+  Show the main swim building to 60–75 minutes and regular
+  open-water work in the final months.
+- **Peak volume and taper justified.** Typical peak weeks run
+  12–16 hours and tapers run 2–3 weeks. If the plan sits outside
+  that, say why on the page (schedule, injury history, first time
+  at the distance) so it reads as a choice, not an oversight.
+- **Date arithmetic.** Compute every phase date from the plan start
+  date and week numbers, then verify they agree. A phase table
+  whose dates are a week off from its week ranges undermines the
+  whole page.
+- **One source of truth.** The dashboard, plan document, poster,
+  and training log must all show the same peak structure, long
+  sessions, and weekly template. When the plan changes, update
+  every artifact in the same pass — including charts and captions,
+  which are the easiest places for the old plan to survive.
+- **Invite critique.** If a qualified coach or experienced athlete
+  comments on the plan, treat it as a free review: fix what is
+  genuinely wrong, defend what is deliberate, and log the change
+  in the training log with the reasoning.
 
 ## Privacy rules (non-negotiable)
 

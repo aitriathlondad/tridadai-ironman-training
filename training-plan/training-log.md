@@ -95,13 +95,14 @@ Nothing was stacked to make up for travel.
 
 Week 7 closed clean. **Week 8 (Dec 28–Jan 3) is a deload**, ~3.5 h: Mon lunch swim 25–30 min easy drills only, Tue easy bike 30–45 min Z1–Z2 or rest, Wed rest, Thu run 20–25 min, Fri technique swim 25–30 min, Sat long bike ~1:30, Sun long run ~35 min.
 
-### Week 8 — Dec 28, 2026–Jan 3, 2027 (1.2 h recorded so far, deload)
+### Week 8 — Dec 28, 2026–Jan 3, 2027 (1.7 h recorded so far, deload)
 
 Deload week, and the first week on the Dec 28 template change: Monday and
 Friday swims, Friday easy spin dropped.
 
 - Mon Dec 28: Lunch swim done, 32 min, 1,450 yd, HR 118.
 - Tue Dec 29: Easy Zwift bike done (Seafoam Circuit, Watopia), 40 min, 10.83 mi, avg 109 W, HR 111 — under the 120 W cap.
+- Thu Dec 31: Run done, 30 min, 3.04 mi at ~9:59/mi, HR 151.
 
 ## Plan changes so far
 

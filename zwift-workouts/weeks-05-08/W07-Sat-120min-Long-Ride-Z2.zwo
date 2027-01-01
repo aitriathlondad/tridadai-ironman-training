@@ -1,0 +1,29 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W07 Sat - 120 min Long Ride Z2</name>
+    <description>IRONMAN Montana plan, Week 7, Saturday Dec 26, 2026. Two-hour long bike, the anchor of Christmas week. Built for FTP 160W, Z2 is 90-120W: main block sits at ~104W on purpose, well under the 120W ceiling (last Saturday averaged ~124W). Base rule still applies: ERG off, free-ride by power, use the targets as a guide. Tingling test: stand 30 seconds every ~12 minutes from early on, shift on the saddle, and note when the left-leg tingling starts and whether standing clears it. Fuel: Skratch Super High-Carb bottle sipped steady, 1 caffeine-free GU around 60 minutes, same as Dec 19.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 7"/>
+    </tags>
+    <workout>
+        <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.62">
+            <textevent timeoffset="60" message="ERG off, free-ride by power. Z2 today is 90-120W, main block ~104W."/>
+            <textevent timeoffset="540" message="Stand 30s now, then every ~12 min. Note any left-leg tingling and when it starts."/>
+        </Warmup>
+        <SteadyState Duration="6000" Power="0.65">
+            <textevent timeoffset="660" message="Stand 30s, shift on the saddle."/>
+            <textevent timeoffset="1380" message="Stand 30s. Tingling yet? Note the time."/>
+            <textevent timeoffset="2100" message="Stand 30s. Keep it under 120W, conversational."/>
+            <textevent timeoffset="2820" message="Stand 30s. Halfway soon: GU around 60 min, keep sipping the Skratch."/>
+            <textevent timeoffset="3540" message="Stand 30s. Does standing clear the tingling?"/>
+            <textevent timeoffset="4260" message="Stand 30s, shift position. Still Z2, no heroics."/>
+            <textevent timeoffset="4980" message="Stand 30s. Last stretch, hold ~104W."/>
+            <textevent timeoffset="5700" message="Stand 30s. Almost home."/>
+        </SteadyState>
+        <Cooldown Duration="600" PowerLow="0.62" PowerHigh="0.45">
+            <textevent timeoffset="60" message="Cooldown. Note tingling onset time and whether standing cleared it."/>
+        </Cooldown>
+    </workout>
+</workout_file>

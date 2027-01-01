@@ -1,0 +1,27 @@
+<workout_file>
+    <author>Freshh for Doug Prough</author>
+    <name>W08 Sat - 90 min Deload Ride Z2</name>
+    <description>IRONMAN Montana plan, Week 8 deload, Saturday Jan 2, 2027. 90-minute long bike, deliberately easy: this is the deload week, so the main block sits at ~99W (0.62 x FTP 160W), low Z2, well under the 120W ceiling. Base rule: ERG off, free-ride by power, targets are a guide. Stand 30 seconds every ~12 minutes for the left-leg tingling routine. Fuel light for a deload ride: one Skratch Super High-Carb bottle sipped steady (roughly 50-60g carbs over the ride is plenty); add a caffeine-free GU around 60 minutes only if hungry. Sunday closes the week with a 35-minute run.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONMAN Montana"/>
+        <tag name="Week 8"/>
+    </tags>
+    <workout>
+        <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.60">
+            <textevent timeoffset="60" message="Deload ride. ERG off, free-ride by power. Main block ~99W, ceiling 120W."/>
+            <textevent timeoffset="540" message="Stand 30s now, then every ~12 min for the tingling routine."/>
+        </Warmup>
+        <SteadyState Duration="4200" Power="0.62">
+            <textevent timeoffset="660" message="Stand 30s, shift on the saddle."/>
+            <textevent timeoffset="1380" message="Stand 30s. Keep it conversational, this is deload."/>
+            <textevent timeoffset="2100" message="Stand 30s. Sip the Skratch steady."/>
+            <textevent timeoffset="2820" message="Stand 30s. Halfway. GU only if hungry today."/>
+            <textevent timeoffset="3540" message="Stand 30s. Hold ~99W, no creeping up."/>
+            <textevent timeoffset="4140" message="Stand 30s. Almost to cooldown."/>
+        </SteadyState>
+        <Cooldown Duration="600" PowerLow="0.60" PowerHigh="0.45">
+            <textevent timeoffset="60" message="Cooldown. Tomorrow: 35 min run to close Week 8."/>
+        </Cooldown>
+    </workout>
+</workout_file>

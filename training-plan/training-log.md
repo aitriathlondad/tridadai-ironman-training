@@ -1,7 +1,7 @@
 # Training log — what actually happened
 
-Updated Dec 29, 2026. Weeks run Monday–Sunday; Week 1 starts Mon Nov 9, 2026.
-Actuals are from Strava (athlete record) plus the training-chat notes where
+Updated Jan 1, 2027. Weeks run Monday–Sunday; Week 1 starts Mon Nov 9, 2026.
+Actuals are from Strava and Apple Health plus the training-chat notes where
 Strava doesn't carry the detail (test blocks, fueling, ankle/shoe checks).
 Planned sessions that were missed are listed as missed — a missed session is
 gone, never stacked onto the next day.
@@ -95,14 +95,18 @@ Nothing was stacked to make up for travel.
 
 Week 7 closed clean. **Week 8 (Dec 28–Jan 3) is a deload**, ~3.5 h: Mon lunch swim 25–30 min easy drills only, Tue easy bike 30–45 min Z1–Z2 or rest, Wed rest, Thu run 20–25 min, Fri technique swim 25–30 min, Sat long bike ~1:30, Sun long run ~35 min.
 
-### Week 8 — Dec 28, 2026–Jan 3, 2027 (1.7 h recorded so far, deload)
+### Week 8 — Dec 28, 2026–Jan 3, 2027 (2.2 h recorded so far, deload)
 
 Deload week, and the first week on the Dec 28 template change: Monday and
 Friday swims, Friday easy spin dropped.
 
 - Mon Dec 28: Lunch swim done, 32 min, 1,450 yd, HR 118.
 - Tue Dec 29: Easy Zwift bike done (Seafoam Circuit, Watopia), 40 min, 10.83 mi, avg 109 W, HR 111 — under the 120 W cap.
-- Thu Dec 31: Run done, 30 min, 3.04 mi at ~9:59/mi, HR 151.
+- Wed Dec 30: Rest + ankle prehab/mobility.
+- Thu Dec 31: Run done, 30 min, 3.04 mi at ~9:59/mi, HR 151. Ankle good.
+- Fri Jan 1: Technique swim done, 29 min, 1,150 yd, HR 113 (Apple Health; not in Strava). Form video reviewed same day.
+- Sat Jan 2: Planned long bike 1:30 Z2 deload (`W08-Sat-90min-Deload-Ride-Z2.zwo`, main block ~99 W, standing breaks every ~12 min).
+- Sun Jan 3: Planned long run 35 min easy to close the deload.
 
 ## Plan changes so far
 
